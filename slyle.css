@@ -35,7 +35,7 @@ header{
 
 nav{
     width: 85%;
-    max-width: 1360;
+    max-width: 1360px;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
@@ -91,5 +91,56 @@ nav .menu a{
 #banner .banner-image img{
     max-width: 1600px;
 }
+#notes{
+    padding-top: 130px;
+}
+
+#notes .notes-content{
+    width: 85%;
+    max-width: 1360px;
+    margin: 0 auto;
+
+}
+
+#skills{
+    padding-top: 130px;
+}
+
+#skills .skills-contan{
+    width: 85%;
+    max-width: 1360px;
+    margin: 0 auto;
+}
+
+#skills .skills-contan .skills-box{
+    display: flex;
+    gap: 24px;
+}
+
+#skills .skills-contan .skills-box .skills-card {
+    padding: 24px;
+    box-shadow:0 6px 4px #00000015;
+    max-width: 322px;
+
+}
+.skills-card img{
+    max-width: 60px;
+    margin-bottom: 30px;
+    background-color:#F95555;
+}
+
+.skills-card h3{
+    font-size: 24px;
+    color: #001931;
+    margin-bottom: 20px;
+}
+
+.skills-card p{
+    font-size: 16px;
+    color: #627382;
+    line-height: 20px;
+}
+
+
 
 
