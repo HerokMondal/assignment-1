@@ -16,6 +16,8 @@
 
 header{
     background-color: #FFFFFF;
+    background: url("../B13-A01-Knowledge-Vault/assets/hero-bg.png");
+    background-position: bottom;
     padding-top: 16px;
     
 }
@@ -28,6 +30,7 @@ header{
     font-size: 16px;
     font-weight: 600;
     color: white;
+    cursor: pointer;
 }
 
 nav{
@@ -47,6 +50,7 @@ nav .menu{
 }
 
 nav .menu a{
+    padding: 24px 16px;
     font-size: 16px;
     width: 365px;
     height: 24px;
@@ -55,7 +59,37 @@ nav .menu a{
     align-items: center;
     text-decoration: none;
     gap: 32;
-
-    
-    
 }
+
+#banner{
+    margin:47px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    align-content: center;
+}
+#banner .banner-contet {
+    max-width: 1360px;
+}
+
+#banner .banner-contet h1 {
+    font-size: 72px;
+    font-weight: bold;
+    color: 30B868;
+    margin-bottom: 16px;
+    color: #30B868;
+
+}
+#banner .banner-contet p{
+
+    font-size: 18px;
+    color: #FFFFFF;
+    line-height: 24px;
+}
+
+#banner .banner-image img{
+    max-width: 1600px;
+}
+
+
